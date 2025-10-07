@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty | IIT Kharagpur Department of Physics</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="logo">
+                <img src="./logo.png" alt="IIT Kharagpur Logo" />
+                <div class="logo-text">
+                    <span class="institution">IIT Kharagpur</span>
+                    <span class="separator">|</span>
+                    <span class="department">Department of Physics</span>
+                </div>
+            </div>
+            <div class="header-links">
+                <a href="#">IIT KGP Home</a>
+                <span class="separator">|</span>
+                <a href="contact.html">Contact</a>
+                <span class="separator">|</span>
+                <a href="#">Search</a>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="academics.html">Academics</a>
+            <a href="research.html">Research</a>
+            <a href="faculty.html" class="active">Faculty</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="news-events.html">News & Events</a>
+        </nav>
+    </header>
+    <main>
+        <section class="faculty-hero">
+            <!-- <div class="faculty-hero-text">Faculty</div> -->
+        </section>
+        <section class="faculty-section">
+            <h2>Meet Our Faculty</h2>
+            <p class="faculty-intro">Our faculty members are engaged in world-class teaching and research, mentoring the next generation of physicists while collaborating with national and international partners. They bring decades of experience and cutting-edge research expertise to create an environment of academic excellence.</p>
+            <div class="faculty-tabs">
+                <button class="faculty-tab active" data-tab="all">All Faculty</button>
+                <button class="faculty-tab" data-tab="professors">Professors</button>
+                <button class="faculty-tab" data-tab="associate">Associate Professors</button>
+                <button class="faculty-tab" data-tab="assistant">Assistant Professors</button>
+                <input type="text" class="faculty-filter" placeholder="Filter by Research Area" />
+            </div>
+            <div class="faculty-list" id="faculty-list">
+                <!-- Faculty cards will be rendered by JS -->
+            </div>
+            <div class="faculty-emeritus">
+                <h3>Emeritus Professors & Visiting Faculty</h3>
+                <div class="faculty-emeritus-list">
+                    <div class="faculty-emeritus-card">
+                        <img src="https://via.placeholder.com/60x60/f0f0f0/666?text=RP" alt="Prof. Emeritus R.K. Pathria" class="faculty-emeritus-photo" />
+                        <div class="faculty-emeritus-info">
+                            <h4>Prof. Emeritus R.K. Pathria</h4>
+                            <div class="emeritus-title">Professor Emeritus</div>
+                            <div class="emeritus-area">Statistical Mechanics</div>
+                            <div class="emeritus-email">Email Id</div>
+                        </div>
+                    </div>
+                    <div class="faculty-emeritus-card">
+                        <img src="https://via.placeholder.com/60x60/f0f0f0/666?text=SB" alt="Prof. Emeritus S.N. Bose" class="faculty-emeritus-photo" />
+                        <div class="faculty-emeritus-info">
+                            <h4>Prof. Emeritus S.N. Bose</h4>
+                            <div class="emeritus-title">Professor Emeritus</div>
+                            <div class="emeritus-area">Quantum Statistics, Mathematical Physics</div>
+                            <div class="emeritus-email">Email Id</div>
+                        </div>
+                    </div>
+                    <div class="faculty-emeritus-card">
+                        <img src="https://via.placeholder.com/60x60/f0f0f0/666?text=CR" alt="Prof. Emeritus C.V. Raman" class="faculty-emeritus-photo" />
+                        <div class="faculty-emeritus-info">
+                            <h4>Prof. Emeritus C.V. Raman</h4>
+                            <div class="emeritus-title">Professor Emeritus</div>
+                            <div class="emeritus-area">Spectroscopy, Optics</div>
+                            <div class="emeritus-email">Email Id</div>
+                        </div>
+                    </div>
+                    <div class="faculty-emeritus-card">
+                        <img src="https://via.placeholder.com/60x60/f0f0f0/666?text=AK" alt="Prof. Emeritus A.P.J. Abdul Kalam" class="faculty-emeritus-photo" />
+                        <div class="faculty-emeritus-info">
+                            <h4>Prof. Emeritus A.P.J. Abdul Kalam</h4>
+                            <div class="emeritus-title">Visiting Professor</div>
+                            <div class="emeritus-area">Aerospace Physics</div>
+                            <div class="emeritus-email">Email Id</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h4>Department of Physics</h4>
+                <p>
+                    <span>Indian Institute of Technology Kharagpur<br>
+                    Kharagpur - 721302, West Bengal, India</span><br>
+                    <span>+91-3222-283908</span><br>
+                    <span>physics@iitkgp.ac.in</span>
+                </p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="#">Publications</a></li>
+                    <li><a href="news-events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Academics</h4>
+                <ul>
+                    <li><a href="academics.html">Undergraduate Programs</a></li>
+                    <li><a href="academics.html">Postgraduate Programs</a></li>
+                    <li><a href="academics.html">Doctoral Programs</a></li>
+                    <li><a href="academics.html">Course Catalog</a></li>
+                    <li><a href="academics.html">Admissions</a></li>
+                    <li><a href="academics.html">Academic Calendar</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Research</h4>
+                <ul>
+                    <li><a href="research.html">Research Areas</a></li>
+                    <li><a href="research.html">Labs & Facilities</a></li>
+                    <li><a href="research.html">Publications</a></li>
+                    <li><a href="research.html">Collaborations</a></li>
+                    <li><a href="research.html">Research Opportunities</a></li>
+                    <li><a href="research.html">Funding</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Department of Physics, IIT Kharagpur. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
